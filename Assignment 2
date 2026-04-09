@@ -1,0 +1,29 @@
+# 1
+a=10
+b=15
+c=a+b
+print(c)
+ #2
+a=10
+b=3.14
+c="Hello"
+d=True
+print(type(a))
+print(type(b))
+print (type(c))
+print(type(d))
+#3
+a=10
+b=5.5
+#convert int to float
+c=float(a)
+#convert float into int
+d=int(b)
+print("integer to float;",c)
+print("float to integer;", d)
+#4
+a=True
+b=False
+print("a and b:",a and b)
+print("a or b:",a and b)
+print("not a:", not a)
